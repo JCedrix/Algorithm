@@ -1,9 +1,8 @@
 {
-  "name": "Ubuntu Dev Environment",
+  "name": "Ubuntu C++ Dev",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
-    "ghcr.io/devcontainers/features/common-utils:2": {},
-    "ghcr.io/devcontainers/features/python:1": { "version": "3.11" }
+    "ghcr.io/devcontainers/features/common-utils:2": {}
   },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y build-essential curl git"
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y build-essential cmake gdb valgrind"
 }
